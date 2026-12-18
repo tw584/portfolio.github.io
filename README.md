@@ -1,81 +1,89 @@
+# Tiancan (Candice) Wang
+
+**Forward-Deployed Platform Engineering | APIs | Data Systems | Operational Workflows**
+
+[LinkedIn](https://www.linkedin.com/in/tiancan-wang/) · [Email](mailto:candice.uswoo@gmail.com)
+
 ## About Me
 
-I'm a Master's student in Statistics and Data Science at Cornell University with a passion for building data-driven systems that are as impactful as they are intelligent. I thrive at the intersection of analytical rigor and real-world application, and I’m currently seeking full-time data scientist, data analyst, data engineer opportunities where I can turn data into decisions that matter.
+I build production systems where frontline operations, application software, data, and deployment meet. At Gofo Inc., I work directly with station employees, frontline users, and DSP operating partners to turn field constraints into secure APIs, governed workflows, and decision tools.
 
-## Education
-- MPS in Statistics and Data Science | Cornell University
-- Bachelor of Arts in Math & Applied Psychology | Boston College
+My work spans onsite discovery, full-stack platform delivery, data engineering, role-based access design, cloud deployment, and production release governance. I am especially interested in Forward Deployed Engineer roles where technical depth and direct user collaboration are equally important.
 
-## Technical Skills
-- **Programming/Big Data:** Python (Pandas, Matplotlib, Pytorch), Hadoop, Hive, Java, SQL, R, Excel, SAS, SPSS, Tableau, AWS
-- **Machine Learning:** Classification, A/B Testing, NLP, Language Modeling, Generative Models, CNN, KNN, Regression
+## Core Capabilities
 
-## Featured Projects
+- **Platform Engineering:** Python, TypeScript, JavaScript, FastAPI, Flask, React, REST API design, Microsoft SQL Server
+- **Cloud & Delivery:** Azure SQL, App Service, Static Web Apps, Container Registry, Key Vault, Docker, GitHub Actions, CI/CD
+- **Data & AI:** SQL, data modeling, automated testing, PyTorch, AWS SageMaker, LLM evaluation, prompt design, Codex, Claude
+- **Forward-Deployed Delivery:** field discovery, workflow design, stakeholder feedback, role-scoped access, release validation, production support
 
-### [Alcohol DIY Generator](https://github.com/tw584/Alcohol_DIY_Generator_Project)
-An interactive cocktail recommendation tool powered by TheCocktailDB API. Users can explore drinks based on ingredients, compare options via A/B testing, and receive personalized suggestions based on their preferences.
+## Selected Platform Work
 
-- **Features:** Multi-tab UI, image-based drink results, A/B preference tracking, personalized drink suggestions
-- **Visualization:** Dynamic charts for user preference trends (glass type, alcohol, ingredients)
-- **Tech Used:** `ipywidgets`, `pandas`, `requests`, `matplotlib`, `seaborn`, `Jupyter`
+### Route Intelligence & Station Operations Platform — Gofo Inc.
 
----
+*Private enterprise application · Jan 2026 – Present*
+
+Built and deployed an integrated logistics platform across React, FastAPI, REST APIs, and SQL Server. The system connects route intelligence, station operations, DSP management, weekly reviews, pricing, and governed operational data.
+
+- Embedded with station employees, frontline users, and DSP operating partners across a growing Northeast network of **20+ stations** to validate route-difficulty and pricing outputs against field conditions
+- Designed the initial route-intelligence, StationOps, and DSP-management modules, then converted user feedback and model-versus-field mismatches into roadmap and workflow improvements
+- Operationalized station, DSP, and route-pricing reviews with **1,252 completed section-level workflows over 17 weeks**, averaging **74 per week**
+- Released StationOps workflows across **49 named role accounts** and implemented administrator, station, DSP, and viewer permissions using database-backed access policies
+- Replaced destructive rule updates with **SCD2 effective dating**, preserving prior pricing and permission versions for auditability, recovery, and controlled backfills
+- Secured crawler credentials in **Azure Key Vault** and matured delivery from reactive bug fixing into controlled staging, regression checks, production approval, and a predictable biweekly release cadence
+
+### Northeast Delivery Quality & Operations Analytics — Gofo Inc.
+
+*Operations analytics and data engineering · Jan 2026 – Aug 2026*
+
+- Engineered authenticated DMS API pipelines with pagination, retries, validation, idempotent Azure SQL MERGE loads, and VM scheduling to process **200,000+ daily records**
+- Built root-cause analysis across SLA, routes, vehicle arrivals, suppliers, stations, and zones, including six-segment drilldowns and review of the **top 100 late waybills per station-zone**
+- Translated operational findings into field changes that contributed to SLA improving from **75% to 92%** as the Northeast moved from **No. 3 to sustained No. 1** in delivery quality
+- Built a four-quadrant DSP framework combining delivery quality with route difficulty, replacing one-dimensional rankings with fairer partner segmentation and performance management
+
+### LLM Evaluation & Model Quality — Mercor.io
+
+*AI Generalist Specialist, Part-time · Oct 2025 – Mar 2026*
+
+- Designed reproducible evaluation rubrics for **10,000+ LLM outputs** across coding, mathematics, and reasoning tasks
+- Refined evaluation prompts, scoring policies, model workflows, and review tooling across **50,000+ AI-generated outputs**, converting recurring failures into repeatable quality-control rules
+
+### Financial Time-Series Modeling — Gravity Investments
+
+*Data Scientist Intern · Jan 2025 – May 2025*
+
+- Built a fault-tolerant pipeline for **15,000+ time-series records** using multiprocessing, retry logic, and per-ticker error isolation
+- Transformed 391 financial and macroeconomic features into **80 model-ready indicators**
+- Implemented a Temporal Fusion Transformer on AWS SageMaker; lowered validation loss by **37%, from 0.158 to 0.103**
+
+## Additional Public Projects
 
 ### [Emotion Classification of Natural Language](https://github.com/tw584/Multiclassfication_sentimental_analysis)
-An NLP project for classifying emotional tone in text using machine learning. Developed as part of CS 3780/5780, this project compares traditional CNN + Bag-of-Words with the transformer-based DistilBERT model.
 
-- **Best Model:** DistilBERT (accuracy 0.77, above baseline)
-- **Techniques:** Supervised learning, feature extraction, transformer embeddings
-- **Tech Used:** `pandas`, `PyTorch`, `Transformers`, `Jupyter`
+Compared CNN and Bag-of-Words approaches with DistilBERT for multiclass emotion classification. The best model achieved **0.77 accuracy**.
 
----
+**Technologies:** Python, PyTorch, Transformers, pandas, Jupyter
 
 ### [College Performance Classification](https://github.com/tw584/College-Data-Analysis-ML-Project)
-A graduate group project from STSCI 5954 that analyzes data from 777 U.S. colleges and universities. Using exploratory data analysis and machine learning models (Logistic Regression and Random Forest), the project classifies institutions as elite or non-elite based on performance metrics like application rates, graduation rates, and alumni donations.
 
-- **Best Model:** Random Forest (highest accuracy and ROC AUC)
-- **Key Insights:** Importance of out-of-state tuition, academic reputation, and student services
-- **Tech Used:** `pandas`, `scikit-learn`, `matplotlib`, `seaborn`, `Jupyter`
+Analyzed 777 U.S. colleges and universities using exploratory analysis, logistic regression, and random forests to classify institutions by performance characteristics.
 
-## Internship & Research Experience
+**Technologies:** Python, pandas, scikit-learn, matplotlib, seaborn, Jupyter
 
-### Gravity Investments — *Machine Learning Engineer (Part-time)*  
-_Ithaca, NY · Jan 2025 – Present_
+## Experience
 
-- Developed a scalable pipeline for 15K+ time-series rows using TINGO and FRED APIs; optimized preprocessing via batch ingestion, feature engineering, and imputation — reducing data prep time by 30%
-- Integrated PyTorch training with AWS SageMaker, leveraging GPU acceleration to handle 396-feature datasets efficiently and enable retraining for forecasting cycles
-- Trained a Temporal Fusion Transformer on financial and macroeconomic data, boosting stock prediction accuracy by 15% and improving investor-style alignment by 38% without compromising precision
+- **Gofo Inc.** — Operations Specialist | Forward-Deployed Platform Engineering, Sep 2026 – Present
+- **Gofo Inc.** — Operations Analyst - Data & BI, Jan 2026 – Aug 2026
+- **Mercor.io** — AI Generalist Specialist, Part-time, Oct 2025 – Mar 2026
+- **Gravity Investments** — Data Scientist Intern, Jan 2025 – May 2025
 
----
+## Education
 
-### Boston College Undergraduate Research — *Data Analyst Researcher*  
-_Boston, MA · Feb 2024 – May 2024_
+- **Cornell University** — MPS in Statistics and Data Science, GPA 3.93/4.0
+- **Boston College** — BA in Mathematics and Applied Psychology, GPA 3.63/4.0
 
-- Created and deployed the Gender IZU (Initiative to Zero Violence) survey using REDCap and Excel (VBA), collecting data from 1,000+ families to evaluate domestic violence interventions
-- Built and normalized multi-department relational databases in SQL Server, improving query speeds from 20 minutes to under 1 second via optimized joins
-- Validated survey logic and pipelines, improving data integrity and reducing entry errors by 40%, enhancing public health insights and collaboration
+## Connect
 
----
-
-### Bank On Boston — *Data Analyst Intern*  
-_Boston, MA · Sep 2023 – Dec 2023_
-
-- Designed and maintained relational databases for 50+ banks using Microsoft SQL Server, improving access to 200+ tables and standardizing financial data reporting
-- Designed KPI-aligned pre/post surveys on budgeting confidence; visualized 20% post-rollout improvement using Tableau
-- Cleaned and analyzed 400+ bank records with Excel (VBA, PivotTables) and R (ggplot2); identified low account-opening rates among youth and proposed outreach to five new schools
-
----
-
-### Apple Distinguished Schools (ADS) Snapshot Studies — *Research Assistant*  
-_Boston, MA · Nov 2022 – Sep 2024_
-
-- Preprocessed student performance and demographic data from 4,000+ schools across 20+ counties using SPSS, boosting efficiency in Apple classroom product deployment by 30%
-- Created 5+ interactive Tableau dashboards for Apple HQ and faculty teams, increasing the adoption of teacher-centric features by 20%
-- Conducted correlation analysis between AI-coded and manually coded qualitative data to identify the top 5 barriers to device adoption, presented at Apple Education’s annual conference
-
-
-## Connect with Me
-
-- [LinkedIn](www.linkedin.com/in/tiancan-wang)
-- Email: tw584@cornell.edu
+- [LinkedIn](https://www.linkedin.com/in/tiancan-wang/)
+- [candice.uswoo@gmail.com](mailto:candice.uswoo@gmail.com)
 
